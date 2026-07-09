@@ -1,6 +1,12 @@
 #ifndef MUSIC_H
 #define MUSIC_H
 
+
+#include <stdint.h>
+
+// Thin wrapper around hUGEDriver (https://github.com/SuperDisk/hUGEDriver).
+
+
 // Thin wrapper around hUGEDriver (https://github.com/SuperDisk/hUGEDriver).
 // Keeping main.c calling music_init()/music_update() instead of the
 // driver's own API means swapping music drivers later only touches
